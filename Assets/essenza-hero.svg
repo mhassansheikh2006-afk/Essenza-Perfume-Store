@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" fill="none">
+  <defs>
+    <linearGradient id="backdrop" x1="140" y1="70" x2="1260" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EEE4D6"/>
+      <stop offset=".48" stop-color="#D8C6AE"/>
+      <stop offset="1" stop-color="#A98B6A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(430 410 -380 398 905 403)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFF9EE" stop-opacity=".92"/>
+      <stop offset="1" stop-color="#FFF9EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="708" y1="355" x2="1016" y2="735" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8E8C9" stop-opacity=".9"/>
+      <stop offset=".3" stop-color="#D8AD70" stop-opacity=".85"/>
+      <stop offset=".68" stop-color="#95663D" stop-opacity=".94"/>
+      <stop offset="1" stop-color="#E6C58E"/>
+    </linearGradient>
+    <linearGradient id="cap" x1="826" y1="206" x2="920" y2="344" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8D2A9"/>
+      <stop offset=".5" stop-color="#A67A43"/>
+      <stop offset="1" stop-color="#E7CEA1"/>
+    </linearGradient>
+    <linearGradient id="label" x1="750" y1="485" x2="976" y2="632" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8F1E5"/>
+      <stop offset="1" stop-color="#E8D7BD"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#C9AE8D"/>
+      <stop offset="1" stop-color="#8E7153"/>
+    </linearGradient>
+    <filter id="shadow" x="592" y="286" width="542" height="598" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+    <filter id="soft-shadow" x="632" y="697" width="485" height="115" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+  <path fill="url(#backdrop)" d="M0 0h1400v900H0z"/>
+  <path fill="url(#glow)" d="M0 0h1400v900H0z"/>
+  <circle cx="1127" cy="175" r="247" fill="#F9F1E5" fill-opacity=".16"/>
+  <circle cx="1115" cy="178" r="195" stroke="#FFF9EF" stroke-opacity=".25"/>
+  <circle cx="1115" cy="178" r="166" stroke="#FFF9EF" stroke-opacity=".13"/>
+  <path fill="#F8F0E4" fill-opacity=".26" d="M0 0h390v900H0z"/>
+  <path stroke="#80694F" stroke-opacity=".42" stroke-width="2" d="M181 676c72-91 124-201 132-343m-94 232c-61-27-91-72-101-139 64 19 103 58 112 116m-77-4c-44-13-72-43-91-88 47 7 78 31 94 69m99-187c-14-55 0-103 40-148 20 55 15 101-21 143m-28 92c-6-52 15-94 60-125 9 50-5 91-43 121m-85 112c-52 5-94-16-124-61 51-9 91 5 120 44"/>
+  <path stroke="#F5EBDD" stroke-opacity=".55" stroke-width="2" d="M183 675c72-91 124-201 132-343"/>
+  <path fill="url(#table)" d="M0 742c238-45 477-56 700-34 265 26 492 17 700-28v220H0V742Z"/>
+  <path stroke="#F4E7D5" stroke-opacity=".36" d="M0 779c292-45 608-43 908-18 169 14 330 9 492-17"/>
+  <ellipse cx="862" cy="778" rx="194" ry="35" fill="#3D2B1D" fill-opacity=".4" filter="url(#soft-shadow)"/>
+  <ellipse cx="862" cy="756" rx="155" ry="25" fill="#64472D" fill-opacity=".24"/>
+  <g filter="url(#shadow)" opacity=".34">
+    <path fill="#382616" d="M788 339h148c13 0 24 11 24 24v45c0 12 7 22 17 30l28 22c19 15 30 38 30 62v197c0 43-35 78-78 78H755c-43 0-78-35-78-78V522c0-24 11-47 30-62l28-22c10-8 17-18 17-30v-45c0-13 11-24 24-24Z"/>
+  </g>
+  <path fill="url(#cap)" stroke="#8E6B3E" stroke-opacity=".7" stroke-width="2" d="M809 210c0-13 11-24 24-24h58c13 0 24 11 24 24v114H809V210Z"/>
+  <path fill="#D9C093" fill-opacity=".5" d="M821 211c0-7 6-13 13-13h6v101h-19V211Z"/>
+  <path fill="#725230" fill-opacity=".65" d="M793 318h138v39H793z"/>
+  <path fill="#D6B77D" d="M802 326h120v11H802z"/>
+  <path fill="url(#glass)" stroke="#F5E4C6" stroke-opacity=".88" stroke-width="4" d="M788 346h148c13 0 24 11 24 24v43c0 13 7 25 17 33l28 22c19 15 30 38 30 62v189c0 43-35 78-78 78H755c-43 0-78-35-78-78V530c0-24 11-47 30-62l28-22c10-8 17-20 17-33v-43c0-13 11-24 24-24Z"/>
+  <path fill="#FFF6E6" fill-opacity=".35" d="M700 531c0-19 9-37 24-49l35-27c9-7 14-18 14-29V375c0-8 6-14 14-14h14v384h-36c-36 0-65-29-65-65V531Z"/>
+  <path fill="#6F4729" fill-opacity=".28" d="M721 589c82 17 167 18 250 0v134c0 27-22 49-49 49H770c-27 0-49-22-49-49V589Z"/>
+  <path fill="url(#label)" stroke="#B99869" stroke-width="2" d="M738 485c0-10 8-18 18-18h202c10 0 18 8 18 18v145c0 10-8 18-18 18H756c-10 0-18-8-18-18V485Z"/>
+  <path stroke="#B99869" stroke-opacity=".72" d="M751 483h212v149H751z"/>
+  <path fill="#9A774E" d="M839 507h18v2h-18zm-12 8c0-1 .9-2 2-2h39a2 2 0 1 1 0 4h-39a2 2 0 0 1-2-2Z"/>
+  <text x="848" y="553" fill="#3B3025" font-family="Georgia,serif" font-size="26" letter-spacing="3" text-anchor="middle">ESSENZA</text>
+  <path stroke="#B99869" stroke-width="1.5" d="M798 567h100"/>
+  <text x="848" y="591" fill="#6E5941" font-family="Arial,sans-serif" font-size="10" letter-spacing="3" text-anchor="middle">PARFUMS</text>
+  <text x="848" y="612" fill="#80694F" font-family="Arial,sans-serif" font-size="8" letter-spacing="2" text-anchor="middle">EAU DE PARFUM</text>
+  <path fill="#FFF8EC" fill-opacity=".38" d="M975 482c11 14 17 31 17 49v206c0 21-10 41-27 54 8-16 12-33 12-52V522c0-14-1-27-2-40Z"/>
+  <path stroke="#FFF6E6" stroke-opacity=".8" stroke-width="3" d="M737 401v42"/>
+  <path stroke="#FFF6E6" stroke-opacity=".62" stroke-width="2" d="M750 382v19"/>
+  <path fill="#F9F1E5" fill-opacity=".55" d="M1011 308c4-5 12-4 15 2l12 24c3 6-1 13-7 14l-25 4c-6 1-11-6-8-12l13-32Z"/>
+  <path fill="#F9F1E5" fill-opacity=".4" d="M1092 385c3-4 9-3 11 2l8 17c2 4-1 9-5 10l-18 3c-5 1-8-4-6-8l10-24Z"/>
+  <text x="1092" y="831" fill="#F8F0E4" fill-opacity=".82" font-family="Georgia,serif" font-size="13" letter-spacing="5" text-anchor="middle">A SIGNATURE, IN EVERY DROP</text>
+</svg>
